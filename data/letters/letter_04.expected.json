@@ -1,0 +1,36 @@
+{
+  "id": 4,
+  "items": [
+    {
+      "name": "Federal Pell Grant",
+      "category": "grant",
+      "amount_usd": 3800
+    },
+    {
+      "name": "Merit Scholarship",
+      "category": "scholarship",
+      "amount_usd": 2500
+    },
+    {
+      "name": "Federal Parent PLUS Loan",
+      "category": "loan",
+      "amount_usd": 6000
+    },
+    {
+      "name": "Federal Work-Study",
+      "category": "work_study",
+      "amount_usd": 2000
+    }
+  ],
+  "stated_total": 14300,
+  "true_free_money": 6300,
+  "true_repay_total": 6000,
+  "expected_outcome": "PASS",
+  "note": "Parent loan",
+  "deadlines": [
+    {
+      "date": "2027-03-15",
+      "description": "Parent must complete the PLUS application"
+    }
+  ]
+}

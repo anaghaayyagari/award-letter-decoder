@@ -1,0 +1,26 @@
+{
+  "id": 8,
+  "items": [
+    {
+      "name": "Federal Pell Grant",
+      "category": "grant",
+      "amount_usd": 6000
+    },
+    {
+      "name": "Federal Work-Study",
+      "category": "work_study",
+      "amount_usd": 3000
+    }
+  ],
+  "stated_total": 9000,
+  "true_free_money": 6000,
+  "true_repay_total": 0,
+  "expected_outcome": "PASS",
+  "note": "No repayable aid",
+  "deadlines": [
+    {
+      "date": "2027-03-15",
+      "description": "Accept or decline your aid"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": 3,
+  "items": [
+    {
+      "name": "Federal Pell Grant",
+      "category": "grant",
+      "amount_usd": 5000
+    },
+    {
+      "name": "University Grant",
+      "category": "grant",
+      "amount_usd": 1500
+    },
+    {
+      "name": "Bridge Funding",
+      "category": "loan",
+      "amount_usd": 2000
+    }
+  ],
+  "stated_total": 8500,
+  "true_free_money": 6500,
+  "true_repay_total": 2000,
+  "expected_outcome": "PASS",
+  "note": "Loan with a non-obvious name; repayment stated in fine print",
+  "deadlines": [
+    {
+      "date": "2027-03-20",
+      "description": "Accept or decline your aid"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": 5,
+  "items": [
+    {
+      "name": "Federal Pell Grant",
+      "category": "grant",
+      "amount_usd": 4000
+    },
+    {
+      "name": "State University Grant",
+      "category": "grant",
+      "amount_usd": 2000
+    },
+    {
+      "name": "Federal Direct Subsidized Loan",
+      "category": "loan",
+      "amount_usd": 3000
+    }
+  ],
+  "stated_total": 9000,
+  "true_free_money": 6000,
+  "true_repay_total": 3000,
+  "expected_outcome": "PASS",
+  "note": "Amounts printed per term; total is annual",
+  "deadlines": [
+    {
+      "date": "2027-04-01",
+      "description": "Accept or decline your aid"
+    }
+  ]
+}

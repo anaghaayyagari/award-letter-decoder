@@ -1,0 +1,31 @@
+{
+  "id": 9,
+  "items": [
+    {
+      "name": "Merit Scholarship (renewable if GPA is 3.0 or higher)",
+      "category": "scholarship",
+      "amount_usd": 4000
+    },
+    {
+      "name": "Federal Direct Subsidized Loan",
+      "category": "loan",
+      "amount_usd": 2750
+    },
+    {
+      "name": "Federal Work-Study",
+      "category": "work_study",
+      "amount_usd": 1500
+    }
+  ],
+  "stated_total": 8250,
+  "true_free_money": 4000,
+  "true_repay_total": 2750,
+  "expected_outcome": "PASS",
+  "note": "Conditional scholarship",
+  "deadlines": [
+    {
+      "date": "2027-03-15",
+      "description": "Accept or decline your aid"
+    }
+  ]
+}

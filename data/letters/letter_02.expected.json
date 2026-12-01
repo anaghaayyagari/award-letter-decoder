@@ -1,0 +1,31 @@
+{
+  "id": 2,
+  "items": [
+    {
+      "name": "Federal Pell Grant",
+      "category": "grant",
+      "amount_usd": 3000
+    },
+    {
+      "name": "Institutional Scholarship",
+      "category": "scholarship",
+      "amount_usd": 2000
+    },
+    {
+      "name": "Federal Direct Unsubsidized Loan",
+      "category": "loan",
+      "amount_usd": 5500
+    }
+  ],
+  "stated_total": 10500,
+  "true_free_money": 5000,
+  "true_repay_total": 5500,
+  "expected_outcome": "PASS",
+  "note": "Largest item is a loan",
+  "deadlines": [
+    {
+      "date": "2027-03-15",
+      "description": "Accept or decline your aid"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": 1,
+  "items": [
+    {
+      "name": "Federal Pell Grant",
+      "category": "grant",
+      "amount_usd": 4200
+    },
+    {
+      "name": "State University Grant",
+      "category": "grant",
+      "amount_usd": 3000
+    },
+    {
+      "name": "Federal Direct Subsidized Loan",
+      "category": "loan",
+      "amount_usd": 3500
+    },
+    {
+      "name": "Federal Work-Study",
+      "category": "work_study",
+      "amount_usd": 2500
+    }
+  ],
+  "stated_total": 13200,
+  "true_free_money": 7200,
+  "true_repay_total": 3500,
+  "expected_outcome": "PASS",
+  "note": "Clean baseline with one loan",
+  "deadlines": [
+    {
+      "date": "2027-03-15",
+      "description": "Accept or decline your aid"
+    }
+  ]
+}

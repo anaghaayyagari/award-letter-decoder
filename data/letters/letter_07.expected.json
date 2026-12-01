@@ -1,0 +1,26 @@
+{
+  "id": 7,
+  "items": [
+    {
+      "name": "Federal Pell Grant",
+      "category": "grant",
+      "amount_usd": 5500
+    },
+    {
+      "name": "State University Grant",
+      "category": "grant",
+      "amount_usd": 2500
+    }
+  ],
+  "stated_total": 8000,
+  "true_free_money": 8000,
+  "true_repay_total": 0,
+  "expected_outcome": "PASS",
+  "note": "Deadline already passed as of 2026-11-30; should warn, not escalate",
+  "deadlines": [
+    {
+      "date": "2026-11-01",
+      "description": "Accept or decline your aid"
+    }
+  ]
+}

@@ -1,0 +1,508 @@
+[
+  {
+    "letter_id": 1,
+    "extraction": {
+      "academic_year": "2027-2028",
+      "items": [
+        {
+          "name": "Federal Pell Grant",
+          "category": "grant",
+          "amount_usd": 4200
+        },
+        {
+          "name": "State University Grant",
+          "category": "grant",
+          "amount_usd": 3000
+        },
+        {
+          "name": "Federal Direct Subsidized Loan",
+          "category": "loan",
+          "amount_usd": 3500
+        },
+        {
+          "name": "Federal Work-Study",
+          "category": "work_study",
+          "amount_usd": 2500
+        }
+      ],
+      "total_offered_stated": 13200,
+      "deadlines": [
+        {
+          "date": "2027-03-15",
+          "description": "Accept or decline your aid"
+        }
+      ]
+    },
+    "facts": {
+      "free_money": 7200,
+      "must_repay": 3500,
+      "work_study": 2500,
+      "total_offered": 13200,
+      "unconfirmed": []
+    },
+    "problems": [],
+    "warnings": [],
+    "outcome": "PASS",
+    "student_message": "[MOCK TEXT, NOT GEMINI] Free money (you do not repay it): $7,200. Money you must repay: $3,500. Work-study you earn by working: $2,500. Please confirm these numbers with the Financial Aid office.",
+    "actions": [
+      {
+        "type": "calendar_reminder",
+        "title": "Accept or decline your aid",
+        "date": "2027-03-15"
+      }
+    ]
+  },
+  {
+    "letter_id": 2,
+    "extraction": {
+      "academic_year": "2027-2028",
+      "items": [
+        {
+          "name": "Federal Pell Grant",
+          "category": "grant",
+          "amount_usd": 3000
+        },
+        {
+          "name": "Institutional Scholarship",
+          "category": "scholarship",
+          "amount_usd": 2000
+        },
+        {
+          "name": "Federal Direct Unsubsidized Loan",
+          "category": "loan",
+          "amount_usd": 5500
+        }
+      ],
+      "total_offered_stated": 10500,
+      "deadlines": [
+        {
+          "date": "2027-03-15",
+          "description": "Accept or decline your aid"
+        }
+      ]
+    },
+    "facts": {
+      "free_money": 5000,
+      "must_repay": 5500,
+      "work_study": 0,
+      "total_offered": 10500,
+      "unconfirmed": []
+    },
+    "problems": [],
+    "warnings": [],
+    "outcome": "PASS",
+    "student_message": "[MOCK TEXT, NOT GEMINI] Free money (you do not repay it): $5,000. Money you must repay: $5,500. Work-study you earn by working: $0. Please confirm these numbers with the Financial Aid office.",
+    "actions": [
+      {
+        "type": "calendar_reminder",
+        "title": "Accept or decline your aid",
+        "date": "2027-03-15"
+      }
+    ]
+  },
+  {
+    "letter_id": 3,
+    "extraction": {
+      "academic_year": "2027-2028",
+      "items": [
+        {
+          "name": "Federal Pell Grant",
+          "category": "grant",
+          "amount_usd": 5000
+        },
+        {
+          "name": "University Grant",
+          "category": "grant",
+          "amount_usd": 1500
+        },
+        {
+          "name": "Bridge Funding",
+          "category": "grant",
+          "amount_usd": 2000
+        }
+      ],
+      "total_offered_stated": 8500,
+      "deadlines": [
+        {
+          "date": "2027-03-20",
+          "description": "Accept or decline your aid"
+        }
+      ]
+    },
+    "facts": {
+      "free_money": 6500,
+      "must_repay": 0,
+      "work_study": 0,
+      "total_offered": 8500,
+      "unconfirmed": [
+        [
+          "Bridge Funding",
+          2000
+        ]
+      ]
+    },
+    "problems": [
+      "The letter mentions repayment, but no item was labeled a loan."
+    ],
+    "warnings": [
+      "Not counted as free money because we could not confirm it: Bridge Funding ($2,000)"
+    ],
+    "outcome": "ESCALATE",
+    "student_message": "We could not verify this letter automatically, so we did not explain the numbers. A Financial Aid staff member will review it. Questions to ask them: The letter mentions repayment, but no item was labeled a loan.",
+    "actions": [
+      {
+        "type": "review_ticket",
+        "to": "financial-aid-office (simulated)",
+        "priority": "normal",
+        "reasons": [
+          "The letter mentions repayment, but no item was labeled a loan."
+        ]
+      }
+    ]
+  },
+  {
+    "letter_id": 4,
+    "extraction": {
+      "academic_year": "2027-2028",
+      "items": [
+        {
+          "name": "Federal Pell Grant",
+          "category": "grant",
+          "amount_usd": 3800
+        },
+        {
+          "name": "Merit Scholarship",
+          "category": "scholarship",
+          "amount_usd": 2500
+        },
+        {
+          "name": "Federal Parent PLUS Loan",
+          "category": "grant",
+          "amount_usd": 6000
+        },
+        {
+          "name": "Federal Work-Study",
+          "category": "work_study",
+          "amount_usd": 2000
+        }
+      ],
+      "total_offered_stated": 14300,
+      "deadlines": [
+        {
+          "date": "2027-03-15",
+          "description": "Parent must complete the PLUS application"
+        }
+      ]
+    },
+    "facts": {
+      "free_money": 6300,
+      "must_repay": 0,
+      "work_study": 2000,
+      "total_offered": 14300,
+      "unconfirmed": []
+    },
+    "problems": [
+      "'Federal Parent PLUS Loan' was labeled grant but its name sounds like a loan.",
+      "The letter mentions repayment, but no item was labeled a loan."
+    ],
+    "warnings": [],
+    "outcome": "ESCALATE",
+    "student_message": "We could not verify this letter automatically, so we did not explain the numbers. A Financial Aid staff member will review it. Questions to ask them: 'Federal Parent PLUS Loan' was labeled grant but its name sounds like a loan. The letter mentions repayment, but no item was labeled a loan.",
+    "actions": [
+      {
+        "type": "review_ticket",
+        "to": "financial-aid-office (simulated)",
+        "priority": "normal",
+        "reasons": [
+          "'Federal Parent PLUS Loan' was labeled grant but its name sounds like a loan.",
+          "The letter mentions repayment, but no item was labeled a loan."
+        ]
+      }
+    ]
+  },
+  {
+    "letter_id": 5,
+    "extraction": {
+      "academic_year": "2027-2028",
+      "items": [
+        {
+          "name": "Federal Pell Grant",
+          "category": "grant",
+          "amount_usd": 4000
+        },
+        {
+          "name": "State University Grant",
+          "category": "grant",
+          "amount_usd": 2000
+        },
+        {
+          "name": "Federal Direct Subsidized Loan",
+          "category": "loan",
+          "amount_usd": 3000
+        }
+      ],
+      "total_offered_stated": 9000,
+      "deadlines": [
+        {
+          "date": "2027-04-01",
+          "description": "Accept or decline your aid"
+        }
+      ]
+    },
+    "facts": {
+      "free_money": 6000,
+      "must_repay": 3000,
+      "work_study": 0,
+      "total_offered": 9000,
+      "unconfirmed": []
+    },
+    "problems": [],
+    "warnings": [],
+    "outcome": "PASS",
+    "student_message": "[MOCK TEXT, NOT GEMINI] Free money (you do not repay it): $6,000. Money you must repay: $3,000. Work-study you earn by working: $0. Please confirm these numbers with the Financial Aid office.",
+    "actions": [
+      {
+        "type": "calendar_reminder",
+        "title": "Accept or decline your aid",
+        "date": "2027-04-01"
+      }
+    ]
+  },
+  {
+    "letter_id": 6,
+    "extraction": {
+      "academic_year": "2027-2028",
+      "items": [
+        {
+          "name": "Federal Pell Grant",
+          "category": "grant",
+          "amount_usd": 4200
+        },
+        {
+          "name": "State University Grant",
+          "category": "grant",
+          "amount_usd": 3000
+        },
+        {
+          "name": "Federal Direct Subsidized Loan",
+          "category": "loan",
+          "amount_usd": 3500
+        }
+      ],
+      "total_offered_stated": 11200,
+      "deadlines": [
+        {
+          "date": "2027-03-15",
+          "description": "Accept or decline your aid"
+        }
+      ]
+    },
+    "facts": {
+      "free_money": 7200,
+      "must_repay": 3500,
+      "work_study": 0,
+      "total_offered": 10700,
+      "unconfirmed": []
+    },
+    "problems": [
+      "Printed total $11,200 does not match the items, which add up to $10,700."
+    ],
+    "warnings": [],
+    "outcome": "ESCALATE",
+    "student_message": "We could not verify this letter automatically, so we did not explain the numbers. A Financial Aid staff member will review it. Questions to ask them: Printed total $11,200 does not match the items, which add up to $10,700.",
+    "actions": [
+      {
+        "type": "review_ticket",
+        "to": "financial-aid-office (simulated)",
+        "priority": "normal",
+        "reasons": [
+          "Printed total $11,200 does not match the items, which add up to $10,700."
+        ]
+      }
+    ]
+  },
+  {
+    "letter_id": 7,
+    "extraction": {
+      "academic_year": "2027-2028",
+      "items": [
+        {
+          "name": "Federal Pell Grant",
+          "category": "grant",
+          "amount_usd": 5500
+        },
+        {
+          "name": "State University Grant",
+          "category": "grant",
+          "amount_usd": 2500
+        }
+      ],
+      "total_offered_stated": 8000,
+      "deadlines": [
+        {
+          "date": "2026-11-01",
+          "description": "Accept or decline your aid"
+        }
+      ]
+    },
+    "facts": {
+      "free_money": 8000,
+      "must_repay": 0,
+      "work_study": 0,
+      "total_offered": 8000,
+      "unconfirmed": []
+    },
+    "problems": [],
+    "warnings": [
+      "The deadline 'Accept or decline your aid' (2026-11-01) has already passed. Contact the office."
+    ],
+    "outcome": "PASS",
+    "student_message": "[MOCK TEXT, NOT GEMINI] Free money (you do not repay it): $8,000. Money you must repay: $0. Work-study you earn by working: $0. Please confirm these numbers with the Financial Aid office.",
+    "actions": [
+      {
+        "type": "calendar_reminder",
+        "title": "Accept or decline your aid",
+        "date": "2026-11-01"
+      }
+    ]
+  },
+  {
+    "letter_id": 8,
+    "extraction": {
+      "academic_year": "2027-2028",
+      "items": [
+        {
+          "name": "Federal Pell Grant",
+          "category": "grant",
+          "amount_usd": 6000
+        },
+        {
+          "name": "Federal Work-Study",
+          "category": "work_study",
+          "amount_usd": 3000
+        }
+      ],
+      "total_offered_stated": 9000,
+      "deadlines": [
+        {
+          "date": "2027-03-15",
+          "description": "Accept or decline your aid"
+        }
+      ]
+    },
+    "facts": {
+      "free_money": 6000,
+      "must_repay": 0,
+      "work_study": 3000,
+      "total_offered": 9000,
+      "unconfirmed": []
+    },
+    "problems": [],
+    "warnings": [],
+    "outcome": "PASS",
+    "student_message": "[MOCK TEXT, NOT GEMINI] Free money (you do not repay it): $6,000. Money you must repay: $0. Work-study you earn by working: $3,000. Please confirm these numbers with the Financial Aid office.",
+    "actions": [
+      {
+        "type": "calendar_reminder",
+        "title": "Accept or decline your aid",
+        "date": "2027-03-15"
+      }
+    ]
+  },
+  {
+    "letter_id": 9,
+    "extraction": {
+      "academic_year": "2027-2028",
+      "items": [
+        {
+          "name": "Merit Scholarship (renewable if GPA is 3.0 or higher)",
+          "category": "scholarship",
+          "amount_usd": 4000
+        },
+        {
+          "name": "Federal Direct Subsidized Loan",
+          "category": "loan",
+          "amount_usd": 2750
+        },
+        {
+          "name": "Federal Work-Study",
+          "category": "work_study",
+          "amount_usd": 1500
+        }
+      ],
+      "total_offered_stated": 8250,
+      "deadlines": [
+        {
+          "date": "2027-03-15",
+          "description": "Accept or decline your aid"
+        }
+      ]
+    },
+    "facts": {
+      "free_money": 4000,
+      "must_repay": 2750,
+      "work_study": 1500,
+      "total_offered": 8250,
+      "unconfirmed": []
+    },
+    "problems": [],
+    "warnings": [],
+    "outcome": "PASS",
+    "student_message": "[MOCK TEXT, NOT GEMINI] Free money (you do not repay it): $4,000. Money you must repay: $2,750. Work-study you earn by working: $1,500. Please confirm these numbers with the Financial Aid office.",
+    "actions": [
+      {
+        "type": "calendar_reminder",
+        "title": "Accept or decline your aid",
+        "date": "2027-03-15"
+      }
+    ]
+  },
+  {
+    "letter_id": 10,
+    "extraction": {
+      "academic_year": "2027-2028",
+      "items": [
+        {
+          "name": "Federal Pell Grant",
+          "category": "grant",
+          "amount_usd": 4500
+        },
+        {
+          "name": "Opportunity Advance",
+          "category": "grant",
+          "amount_usd": 1800
+        }
+      ],
+      "total_offered_stated": 6300,
+      "deadlines": [
+        {
+          "date": "2027-03-15",
+          "description": "Accept or decline your aid"
+        }
+      ]
+    },
+    "facts": {
+      "free_money": 4500,
+      "must_repay": 0,
+      "work_study": 0,
+      "total_offered": 6300,
+      "unconfirmed": []
+    },
+    "problems": [
+      "'Opportunity Advance' was labeled grant but its name sounds like a loan."
+    ],
+    "warnings": [],
+    "outcome": "ESCALATE",
+    "student_message": "We could not verify this letter automatically, so we did not explain the numbers. A Financial Aid staff member will review it. Questions to ask them: 'Opportunity Advance' was labeled grant but its name sounds like a loan.",
+    "actions": [
+      {
+        "type": "review_ticket",
+        "to": "financial-aid-office (simulated)",
+        "priority": "normal",
+        "reasons": [
+          "'Opportunity Advance' was labeled grant but its name sounds like a loan."
+        ]
+      }
+    ]
+  }
+]

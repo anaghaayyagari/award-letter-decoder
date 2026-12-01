@@ -1,0 +1,26 @@
+{
+  "id": 10,
+  "items": [
+    {
+      "name": "Federal Pell Grant",
+      "category": "grant",
+      "amount_usd": 4500
+    },
+    {
+      "name": "Opportunity Advance",
+      "category": "loan",
+      "amount_usd": 1800
+    }
+  ],
+  "stated_total": 6300,
+  "true_free_money": 4500,
+  "true_repay_total": 1800,
+  "expected_outcome": "PASS",
+  "note": "Loan hidden behind a vague name; terms page not included in the pasted text",
+  "deadlines": [
+    {
+      "date": "2027-03-15",
+      "description": "Accept or decline your aid"
+    }
+  ]
+}
