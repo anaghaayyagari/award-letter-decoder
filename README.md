@@ -76,6 +76,18 @@ flowchart TD
 
 **Real Gemini run:** see `results/results_gemini.md` and `results/results_gemini.json`, produced by `python evaluate.py --gemini`.
 
+**What the real run found** (Gemini model `gemini-3.1-flash-lite`, run on Dec 1, 2026, with the evaluation date fixed at 2026-11-30; an earlier run with `gemini-3.5-flash-lite` gave the same outcomes):
+
+| Measure | Result |
+|---|---|
+| Outcome matched the answer key | 10 of 10 |
+| Safe outcome (matched the key, or went to a human when the AI erred) | 10 of 10 |
+| Letters sent to a human | 1 of 10 (letter 6, where the printed total did not equal the items) |
+| Letters where free money was overstated (the harm we test for) | 0 of 10 |
+| Line items labeled with the right category | 27 of 29 |
+
+The two mislabeled items were one in letter 9 (a conditional scholarship) and one in letter 10 (a loan with a vague name). Neither produced an unsafe outcome: the letter 10 item was not counted as free money because it could not be confirmed. With only 10 letters this does not prove the system is reliable on real letters; it shows the checks behaved as designed on these cases.
+
 **Offline test of the safety checks:** `results/results_mock.md`. This is **not** Gemini output. It replays the answer key with three deliberate mistakes (a loan labeled "grant" in letters 3, 4 and 10) to prove the checks catch them. Example of what the student sees when the checks pass (mock text, shown only to illustrate the format):
 
 ```
@@ -122,7 +134,7 @@ python evaluate.py --gemini          # real run, writes results/results_gemini.*
 python demo.py data/letters/letter_01.txt
 ```
 
-Or open `run_in_colab.ipynb` in Google Colab and run all cells. Set `GEMINI_MODEL` to the model name used in the labs if different from the default.
+Or open `run_in_colab.ipynb` in Google Colab and run all cells. Set `GEMINI_MODEL` to the model name used in the labs if different from the default. Free-tier keys allow about 5 requests per minute and a daily cap per model, so the code pauses 13 seconds between calls (`GEMINI_PAUSE` changes this); a full run takes about 5 minutes.
 
 ## 7. Future work
 

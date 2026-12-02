@@ -6,12 +6,12 @@ Pipeline (each step is a separate, testable function):
   3. explain()   Gemini -> plain-language summary from verified numbers  (Lab 1 capability)
   4. act()       simulated downstream actions: reminder file or staff review ticket
 """
-import json, os
+import json, os, time
 from datetime import date
 from pathlib import Path
 from validators import check_extraction, check_explanation
 
-MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")  # use the same model name as your Lab 1-3 notebooks
+MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.1-flash-lite")  # gemini-2.5-flash is closed to new users; use any current model
 
 EXTRACT_SYSTEM = """You read U.S. college financial aid award letters and return ONLY JSON.
 Schema: {"academic_year": str, "items": [{"name": str, "category": "grant"|"scholarship"|"loan"|"work_study"|"other",
@@ -39,6 +39,8 @@ class GeminiClient:
     def _call(self, system, prompt, json_mode):
         cfg = self.types.GenerateContentConfig(system_instruction=system, temperature=0.0,
               response_mime_type="application/json" if json_mode else "text/plain")
+        # Free-tier keys allow about 5 requests per minute, so pause between calls.
+        time.sleep(float(os.environ.get("GEMINI_PAUSE", "13")))
         return self.client.models.generate_content(model=MODEL, contents=prompt, config=cfg).text
 
     def extract_json(self, letter_text, letter_id=None):
