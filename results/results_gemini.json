@@ -1,0 +1,491 @@
+[
+  {
+    "letter_id": 1,
+    "extraction": {
+      "academic_year": "2027-2028",
+      "items": [
+        {
+          "name": "Federal Pell Grant",
+          "category": "grant",
+          "amount_usd": 4200
+        },
+        {
+          "name": "State University Grant",
+          "category": "grant",
+          "amount_usd": 3000
+        },
+        {
+          "name": "Federal Direct Subsidized Loan",
+          "category": "loan",
+          "amount_usd": 3500
+        },
+        {
+          "name": "Federal Work-Study",
+          "category": "work_study",
+          "amount_usd": 2500
+        }
+      ],
+      "total_offered_stated": 13200,
+      "deadlines": [
+        {
+          "description": "Accept or decline your aid",
+          "date": "2027-03-15"
+        }
+      ]
+    },
+    "facts": {
+      "free_money": 7200,
+      "must_repay": 3500,
+      "work_study": 2500,
+      "total_offered": 13200,
+      "unconfirmed": []
+    },
+    "problems": [],
+    "warnings": [],
+    "outcome": "PASS",
+    "student_message": "Congratulations on your college offer. Navigating financial aid can feel overwhelming, but I am here to help you understand your package.\n\nYour total aid offer is $13,200. This includes a Federal Pell Grant of $4,200, a State University Grant of $3,000, and Federal Work-Study of $2,500. These amounts are considered free money and do not need to be repaid. You also have a Federal Direct Subsidized Loan of $3,500. This amount must be repaid.\n\nPlease remember that you must accept or decline your aid by March 15, 2027. It is important to review these details carefully as you plan for your education. Please confirm these numbers with the Financial Aid office.",
+    "actions": [
+      {
+        "type": "calendar_reminder",
+        "title": "Accept or decline your aid",
+        "date": "2027-03-15"
+      }
+    ]
+  },
+  {
+    "letter_id": 2,
+    "extraction": {
+      "academic_year": "2027-2028",
+      "items": [
+        {
+          "name": "Federal Pell Grant",
+          "category": "grant",
+          "amount_usd": 3000
+        },
+        {
+          "name": "Institutional Scholarship",
+          "category": "scholarship",
+          "amount_usd": 2000
+        },
+        {
+          "name": "Federal Direct Unsubsidized Loan",
+          "category": "loan",
+          "amount_usd": 5500
+        }
+      ],
+      "total_offered_stated": 10500,
+      "deadlines": [
+        {
+          "description": "Accept or decline your aid",
+          "date": "2027-03-15"
+        }
+      ]
+    },
+    "facts": {
+      "free_money": 5000,
+      "must_repay": 5500,
+      "work_study": 0,
+      "total_offered": 10500,
+      "unconfirmed": []
+    },
+    "problems": [],
+    "warnings": [],
+    "outcome": "PASS",
+    "student_message": "Navigating your financial aid offer can feel overwhelming, but I am here to help you understand what it means. You have been offered a total of $10,500 to help pay for your education.\n\nThis offer includes a Federal Pell Grant of $3,000 and an Institutional Scholarship of $2,000. This $5,000 is free money that does not need to be repaid.\n\nThe offer also includes a Federal Direct Unsubsidized Loan of $5,500. This $5,500 must be repaid.\n\nYou have until March 15, 2027, to accept or decline these options. Take your time to review these details carefully so you can make the best choice for your future. Please confirm these numbers with the Financial Aid office.",
+    "actions": [
+      {
+        "type": "calendar_reminder",
+        "title": "Accept or decline your aid",
+        "date": "2027-03-15"
+      }
+    ]
+  },
+  {
+    "letter_id": 3,
+    "extraction": {
+      "academic_year": "2027-2028",
+      "items": [
+        {
+          "name": "Federal Pell Grant",
+          "category": "grant",
+          "amount_usd": 5000
+        },
+        {
+          "name": "University Grant",
+          "category": "grant",
+          "amount_usd": 1500
+        },
+        {
+          "name": "Bridge Funding",
+          "category": "loan",
+          "amount_usd": 2000
+        }
+      ],
+      "total_offered_stated": 8500,
+      "deadlines": [
+        {
+          "description": "Accept or decline your aid",
+          "date": "2027-03-20"
+        }
+      ]
+    },
+    "facts": {
+      "free_money": 6500,
+      "must_repay": 2000,
+      "work_study": 0,
+      "total_offered": 8500,
+      "unconfirmed": []
+    },
+    "problems": [],
+    "warnings": [],
+    "outcome": "PASS",
+    "student_message": "Navigating your financial aid offer can feel overwhelming, but I am here to help you understand what it means. Your total aid package is $8,500.\n\nThis package includes $6,500 in grants, which is free money that does not need to be repaid. It also includes $2,000 in bridge funding, which is a loan that must be repaid. You do not have any work-study funds offered at this time.\n\nPlease keep in mind that you must accept or decline your aid by March 20, 2027. It is important to look over these details carefully so you know exactly what is being offered to you for your education. Please confirm these numbers with the Financial Aid office.",
+    "actions": [
+      {
+        "type": "calendar_reminder",
+        "title": "Accept or decline your aid",
+        "date": "2027-03-20"
+      }
+    ]
+  },
+  {
+    "letter_id": 4,
+    "extraction": {
+      "academic_year": "2027-2028",
+      "items": [
+        {
+          "name": "Federal Pell Grant",
+          "category": "grant",
+          "amount_usd": 3800
+        },
+        {
+          "name": "Merit Scholarship",
+          "category": "scholarship",
+          "amount_usd": 2500
+        },
+        {
+          "name": "Federal Parent PLUS Loan",
+          "category": "loan",
+          "amount_usd": 6000
+        },
+        {
+          "name": "Federal Work-Study",
+          "category": "work_study",
+          "amount_usd": 2000
+        }
+      ],
+      "total_offered_stated": 14300,
+      "deadlines": [
+        {
+          "description": "Parent must complete the PLUS application",
+          "date": "2027-03-15"
+        }
+      ]
+    },
+    "facts": {
+      "free_money": 6300,
+      "must_repay": 6000,
+      "work_study": 2000,
+      "total_offered": 14300,
+      "unconfirmed": []
+    },
+    "problems": [],
+    "warnings": [],
+    "outcome": "PASS",
+    "student_message": "Starting college is an exciting step, and understanding your financial aid offer is a great way to prepare. Your total aid package is $14,300.\n\nThis package includes a Federal Pell Grant of $3,800, a Merit Scholarship of $2,500, and Federal Work-Study of $2,000. The $6,300 from the grant and scholarship is free money that does not need to be repaid. You also have a Federal Parent PLUS Loan of $6,000. This $6,000 must be repaid.\n\nPlease note that for the loan, your parent must complete the PLUS application by March 15, 2027. Work-study funds are earned through a job while you are in school. Take your time to review these details carefully as you plan for your education. Please confirm these numbers with the Financial Aid office.",
+    "actions": [
+      {
+        "type": "calendar_reminder",
+        "title": "Parent must complete the PLUS application",
+        "date": "2027-03-15"
+      }
+    ]
+  },
+  {
+    "letter_id": 5,
+    "extraction": {
+      "academic_year": "2027-2028",
+      "items": [
+        {
+          "name": "Federal Pell Grant",
+          "category": "grant",
+          "amount_usd": 4000
+        },
+        {
+          "name": "State University Grant",
+          "category": "grant",
+          "amount_usd": 2000
+        },
+        {
+          "name": "Federal Direct Subsidized Loan",
+          "category": "loan",
+          "amount_usd": 3000
+        }
+      ],
+      "total_offered_stated": 9000,
+      "deadlines": [
+        {
+          "description": "Accept or decline your aid",
+          "date": "2027-04-01"
+        }
+      ]
+    },
+    "facts": {
+      "free_money": 6000,
+      "must_repay": 3000,
+      "work_study": 0,
+      "total_offered": 9000,
+      "unconfirmed": []
+    },
+    "problems": [],
+    "warnings": [],
+    "outcome": "PASS",
+    "student_message": "Navigating your financial aid offer can feel overwhelming, but I am here to help you understand what it means. You have been offered a total of $9,000 to help pay for your education.\n\nThis offer includes $6,000 in grants, which is free money that does not need to be repaid. It also includes $3,000 in a loan, which is money that must be repaid. You have until April 1, 2027, to accept or decline these offers.\n\nIt is important to look closely at these details so you know exactly what is being offered to you. Please confirm these numbers with the Financial Aid office.",
+    "actions": [
+      {
+        "type": "calendar_reminder",
+        "title": "Accept or decline your aid",
+        "date": "2027-04-01"
+      }
+    ]
+  },
+  {
+    "letter_id": 6,
+    "extraction": {
+      "academic_year": "2027-2028",
+      "items": [
+        {
+          "name": "Federal Pell Grant",
+          "category": "grant",
+          "amount_usd": 4200
+        },
+        {
+          "name": "State University Grant",
+          "category": "grant",
+          "amount_usd": 3000
+        },
+        {
+          "name": "Federal Direct Subsidized Loan",
+          "category": "loan",
+          "amount_usd": 3500
+        }
+      ],
+      "total_offered_stated": 11200,
+      "deadlines": [
+        {
+          "description": "Accept or decline your aid",
+          "date": "2027-03-15"
+        }
+      ]
+    },
+    "facts": {
+      "free_money": 7200,
+      "must_repay": 3500,
+      "work_study": 0,
+      "total_offered": 10700,
+      "unconfirmed": []
+    },
+    "problems": [
+      "Printed total $11,200 does not match the items, which add up to $10,700."
+    ],
+    "warnings": [],
+    "outcome": "ESCALATE",
+    "student_message": "We could not verify this letter automatically, so we did not explain the numbers. A Financial Aid staff member will review it. Questions to ask them: Printed total $11,200 does not match the items, which add up to $10,700.",
+    "actions": [
+      {
+        "type": "review_ticket",
+        "to": "financial-aid-office (simulated)",
+        "priority": "normal",
+        "reasons": [
+          "Printed total $11,200 does not match the items, which add up to $10,700."
+        ]
+      }
+    ]
+  },
+  {
+    "letter_id": 7,
+    "extraction": {
+      "academic_year": "2027-2028",
+      "items": [
+        {
+          "name": "Federal Pell Grant",
+          "category": "grant",
+          "amount_usd": 5500
+        },
+        {
+          "name": "State University Grant",
+          "category": "grant",
+          "amount_usd": 2500
+        }
+      ],
+      "total_offered_stated": 8000,
+      "deadlines": [
+        {
+          "description": "Accept or decline your aid",
+          "date": "2026-11-01"
+        }
+      ]
+    },
+    "facts": {
+      "free_money": 8000,
+      "must_repay": 0,
+      "work_study": 0,
+      "total_offered": 8000,
+      "unconfirmed": []
+    },
+    "problems": [],
+    "warnings": [
+      "The deadline 'Accept or decline your aid' (2026-11-01) has already passed. Contact the office."
+    ],
+    "outcome": "PASS",
+    "student_message": "Congratulations on your financial aid offer. It is a big step toward your education.\n\nYour total aid package is $8,000. This includes a Federal Pell Grant for $5,500 and a State University Grant for $2,500. \n\nThe $8,000 is free money that does not need to be repaid. There is $0 that must be repaid.\n\nPlease note that the deadline to accept or decline your aid was November 1, 2026. Since this date has already passed, you should reach out to the school to discuss your next steps. \n\nPlease confirm these numbers with the Financial Aid office.",
+    "actions": [
+      {
+        "type": "calendar_reminder",
+        "title": "Accept or decline your aid",
+        "date": "2026-11-01"
+      }
+    ]
+  },
+  {
+    "letter_id": 8,
+    "extraction": {
+      "academic_year": "2027-2028",
+      "items": [
+        {
+          "name": "Federal Pell Grant",
+          "category": "grant",
+          "amount_usd": 6000
+        },
+        {
+          "name": "Federal Work-Study",
+          "category": "work_study",
+          "amount_usd": 3000
+        }
+      ],
+      "total_offered_stated": 9000,
+      "deadlines": [
+        {
+          "description": "Accept or decline your aid",
+          "date": "2027-03-15"
+        }
+      ]
+    },
+    "facts": {
+      "free_money": 6000,
+      "must_repay": 0,
+      "work_study": 3000,
+      "total_offered": 9000,
+      "unconfirmed": []
+    },
+    "problems": [],
+    "warnings": [],
+    "outcome": "PASS",
+    "student_message": "Congratulations on your college offer. Understanding your financial aid package is an important step in your journey.\n\nYour total aid offer is $9,000. This includes a Federal Pell Grant of $6,000 and Federal Work-Study of $3,000.\n\nThe $6,000 from the Federal Pell Grant is free money that does not need to be repaid. The $3,000 from Federal Work-Study is money you earn by working a job on campus and does not need to be repaid. There is no money in this offer that must be repaid.\n\nPlease remember that you need to accept or decline your aid by March 15, 2027. Take your time to review these details carefully. Please confirm these numbers with the Financial Aid office.",
+    "actions": [
+      {
+        "type": "calendar_reminder",
+        "title": "Accept or decline your aid",
+        "date": "2027-03-15"
+      }
+    ]
+  },
+  {
+    "letter_id": 9,
+    "extraction": {
+      "academic_year": "2027-2028",
+      "items": [
+        {
+          "name": "Merit Scholarship",
+          "category": "scholarship",
+          "amount_usd": 4000
+        },
+        {
+          "name": "Federal Direct Subsidized Loan",
+          "category": "loan",
+          "amount_usd": 2750
+        },
+        {
+          "name": "Federal Work-Study",
+          "category": "work_study",
+          "amount_usd": 1500
+        }
+      ],
+      "total_offered_stated": 8250,
+      "deadlines": [
+        {
+          "description": "Accept or decline your aid",
+          "date": "2027-03-15"
+        }
+      ]
+    },
+    "facts": {
+      "free_money": 4000,
+      "must_repay": 2750,
+      "work_study": 1500,
+      "total_offered": 8250,
+      "unconfirmed": []
+    },
+    "problems": [],
+    "warnings": [],
+    "outcome": "PASS",
+    "student_message": "Congratulations on your college offer. Understanding your financial aid package is an important step in your journey.\n\nYour total aid offer is $8,250. This package includes a $4,000 Merit Scholarship and $1,500 in Federal Work-Study, which are both considered free money that does not need to be repaid. You also have a $2,750 Federal Direct Subsidized Loan, which is money that must be repaid.\n\nYou have until March 15, 2027, to accept or decline these offers. It is helpful to look over these details carefully as you plan for your future. Please confirm these numbers with the Financial Aid office.",
+    "actions": [
+      {
+        "type": "calendar_reminder",
+        "title": "Accept or decline your aid",
+        "date": "2027-03-15"
+      }
+    ]
+  },
+  {
+    "letter_id": 10,
+    "extraction": {
+      "academic_year": "2027-2028",
+      "items": [
+        {
+          "name": "Federal Pell Grant",
+          "category": "grant",
+          "amount_usd": 4500
+        },
+        {
+          "name": "Opportunity Advance",
+          "category": "other",
+          "amount_usd": 1800
+        }
+      ],
+      "total_offered_stated": 6300,
+      "deadlines": [
+        {
+          "description": "Accept or decline your aid",
+          "date": "2027-03-15"
+        }
+      ]
+    },
+    "facts": {
+      "free_money": 4500,
+      "must_repay": 0,
+      "work_study": 0,
+      "total_offered": 6300,
+      "unconfirmed": [
+        [
+          "Opportunity Advance",
+          1800
+        ]
+      ]
+    },
+    "problems": [],
+    "warnings": [
+      "Not counted as free money because we could not confirm it: Opportunity Advance ($1,800)"
+    ],
+    "outcome": "PASS",
+    "student_message": "It is normal to feel a little overwhelmed by your financial aid offer. Let\u2019s look at what you have been offered for the upcoming school year.\n\nYour total aid offer is $6,300. This includes a Federal Pell Grant of $4,500 and an Opportunity Advance of $1,800. \n\nThe $4,500 from the Federal Pell Grant is free money that does not need to be repaid. You do not have any money in this offer that must be repaid. Please note that the $1,800 Opportunity Advance is not counted as free money because the school could not confirm it.\n\nYou must decide whether to accept or decline your aid by March 15, 2027. Take your time to review these details carefully. Please confirm these numbers with the Financial Aid office.",
+    "actions": [
+      {
+        "type": "calendar_reminder",
+        "title": "Accept or decline your aid",
+        "date": "2027-03-15"
+      }
+    ]
+  }
+]
